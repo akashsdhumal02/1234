@@ -27,7 +27,7 @@ if not st.session_state.logged_in:
   username = st.text_input("Username")
   password = st.text_input("Password", type="password")
   if st.button("Login"):
-    if username == "admin" and hash_password(Akash@1234) == ADMIN_PASSWORD_HASH:
+    if username == "admin" and hash_password(password) == ADMIN_PASSWORD_HASH:
       st.session_state.logged_in = True
       st.success("Login Successful! 🎉")
       st.rerun()
